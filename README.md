@@ -18,7 +18,8 @@
 - Python
 - JavaScript
 - C / C++
-
+- Html / css
+  
 **Frameworks & Tools**
 - Spring Boot
 - Android Studio
