@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Eren</h1>
+<h1 align="center">Hi 👋, I'm Vijay</h1>
 <h3 align="center">Developer | Tech Enthusiast | Open Source Learner</h3>
 
 ---
